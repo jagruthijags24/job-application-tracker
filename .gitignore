@@ -1,0 +1,22 @@
+# Secrets and credentials - never commit
+.env
+token.json
+credentials.json
+
+# Local data
+data/
+*.db
+*.xlsx
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo

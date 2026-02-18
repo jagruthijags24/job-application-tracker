@@ -1,0 +1,14 @@
+# Deploy to Render: connect this repo at https://dashboard.render.com
+# Netlify cannot run this app (it needs a long-running server).
+
+services:
+  - type: web
+    name: job-application-tracker
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app
+    envVars:
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: GMAIL_CREDENTIALS_JSON
+        sync: false
